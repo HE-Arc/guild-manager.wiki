@@ -1,11 +1,11 @@
-## V0:MVP
+## V0 : MVP
 ### Élément centrale de l'application fonctionnel
 - Un admin peut créer un event et s'y inscrire
 - Un utilisateur peut s'inscrire à un event
 - Un admin peut entrer les loots obtenus par les membres lors d'un event
 - Un utilisateur peut visualiser l'historique d'attribution des loots
 
-## V1:Fonctionnalités de base
+## V1 : Fonctionnalités de base
 ### Application fonctionnelle
 - Un utilisateur peut s'enregistrer 
 - Un utilisateur peut enregistrer un/des personnage/s
@@ -14,6 +14,6 @@
 - Un admin peut nommer d'autres membres admin
 - Un admin peut choisir les membres pour chaque event
 
-## V2:Fonctionnalités supplémentaires
+## V2 : Fonctionnalités supplémentaires
 - Un admin peut attribuer un système de loot à sa guilde
 - Un admin peut modifier ce système de loot
