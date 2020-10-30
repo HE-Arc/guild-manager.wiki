@@ -1,4 +1,4 @@
 Welcome to the guild-manager wiki!
 
-- [Project sketches](lootmaster_sketches.pdf)
+- [Project sketches](guild-manager_sketches.pdf)
 - [Versions](Milestones)
