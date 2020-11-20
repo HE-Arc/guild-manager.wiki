@@ -4,6 +4,6 @@ Welcome to the guild-manager wiki!
 - [Schéma de la base de données](db_diagram/db.png) 
 - [Versions](Milestones)
 
-# Launch
+## Launch
 - `npm install` and `npm run watch` in one terminal
 - then `php artisan serve` in another
