@@ -5,6 +5,5 @@ Welcome to the guild-manager wiki!
 - [Versions](Milestones)
 
 # Launch
-`npm install`
-`npm run watch`
-`php artisan serve`
+- `npm install` and `npm run watch` in one terminal
+- then `php artisan serve` in another
