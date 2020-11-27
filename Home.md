@@ -9,6 +9,8 @@ Welcome to the guild-manager wiki!
 - then `php artisan serve` in another
 
 ## Links
+- Vuetify:
+   - https://vuetifyjs.com/en/getting-started/wireframes/
 - Vuex:
    - https://www.digitalocean.com/community/tutorials/handling-authentication-in-vue-using-vuex
 - Vue-router:
