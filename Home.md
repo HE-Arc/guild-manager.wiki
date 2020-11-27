@@ -15,3 +15,8 @@ Welcome to the guild-manager wiki!
    - https://www.digitalocean.com/community/tutorials/how-to-set-up-vue-js-authentication-and-route-handling-using-vue-router
    - https://router.vuejs.org/guide/advanced/meta.html
    - https://router.vuejs.org/guide/advanced/navigation-guards.html#global-before-guards
+- Eloquent:
+   - https://laravel.com/docs/8.x/eloquent
+   - https://stackoverflow.com/questions/30560485/create-models-from-database-in-laravel-5
+
+
