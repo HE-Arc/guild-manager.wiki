@@ -9,3 +9,9 @@ Welcome to the guild-manager wiki!
 - then `php artisan serve` in another
 
 ## Links
+- Vuex:
+   - https://www.digitalocean.com/community/tutorials/handling-authentication-in-vue-using-vuex
+- Vue-router:
+   - https://www.digitalocean.com/community/tutorials/how-to-set-up-vue-js-authentication-and-route-handling-using-vue-router
+   - https://router.vuejs.org/guide/advanced/meta.html
+   - https://router.vuejs.org/guide/advanced/navigation-guards.html#global-before-guards
