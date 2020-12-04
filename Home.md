@@ -15,6 +15,7 @@ Welcome to the guild-manager wiki!
    - https://vuetifyjs.com/en/getting-started/wireframes/
 - Vuex:
    - https://www.digitalocean.com/community/tutorials/handling-authentication-in-vue-using-vuex
+   - ATTENTION MUTATIONS MULTIPLE PARAMS: https://stackoverflow.com/questions/46097687/vuex-passing-multiple-parameters-to-mutation
 - Vue-router:
    - https://www.digitalocean.com/community/tutorials/how-to-set-up-vue-js-authentication-and-route-handling-using-vue-router
    - https://router.vuejs.org/guide/advanced/meta.html
