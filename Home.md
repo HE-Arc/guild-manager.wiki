@@ -9,6 +9,8 @@ Welcome to the guild-manager wiki!
 - then `php artisan serve` in another
 
 ## Links
+- Vue:
+   - https://stackoverflow.com/questions/43292810/how-to-call-a-method-in-vue-app-from-the-vue-component
 - Vuetify:
    - https://vuetifyjs.com/en/getting-started/wireframes/
 - Vuex:
@@ -20,5 +22,10 @@ Welcome to the guild-manager wiki!
 - Eloquent:
    - https://laravel.com/docs/8.x/eloquent
    - https://stackoverflow.com/questions/30560485/create-models-from-database-in-laravel-5
+- Laravel:
+   - https://laravel.com/docs/8.x/requests
+- Axios:
+   - https://github.com/axios/axios
+   - https://medium.com/javascript-in-plain-english/implement-movie-app-with-vue-vuetify-axios-open-movie-database-api-d12290318cf9
 
 
