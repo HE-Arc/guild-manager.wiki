@@ -25,6 +25,7 @@ Welcome to the guild-manager wiki!
    - https://stackoverflow.com/questions/30560485/create-models-from-database-in-laravel-5
 - Laravel:
    - https://laravel.com/docs/8.x/requests
+   - https://www.studentstutorial.com/laravel/insert-data-laravel#:~:text=For%20insert%20data%20in%20MySQL,%2C%20column3%2C...)
 - Axios:
    - https://github.com/axios/axios
    - https://medium.com/javascript-in-plain-english/implement-movie-app-with-vue-vuetify-axios-open-movie-database-api-d12290318cf9
