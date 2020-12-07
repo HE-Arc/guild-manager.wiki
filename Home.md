@@ -9,6 +9,7 @@ Welcome to the guild-manager wiki!
 - then `php artisan serve` in another
 
 ## Deployment
+- open *git bash*
 - `ssh poweruser@guildmanager.srvz-webapp.he-arc.ch –p1427`
 
 ## Links
