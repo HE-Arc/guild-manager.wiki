@@ -8,6 +8,9 @@ Welcome to the guild-manager wiki!
 - `npm install` and `npm run watch` in one terminal
 - then `php artisan serve` in another
 
+## Deployment
+- `ssh poweruser@guildmanager.srvz-webapp.he-arc.ch –p1427`
+
 ## Links
 - Vue:
    - https://stackoverflow.com/questions/43292810/how-to-call-a-method-in-vue-app-from-the-vue-component
