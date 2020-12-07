@@ -10,7 +10,7 @@ Welcome to the guild-manager wiki!
 
 ## Deployment
 - open *git bash*
-- `ssh poweruser@guildmanager.srvz-webapp.he-arc.ch –p1427` (be sure to have a registered ssh key on your `.ssh/` folder
+- `ssh poweruser@guildmanager.srvz-webapp.he-arc.ch –p1427` (be sure to have a registered ssh key in your `.ssh/id_rsa.pub` file)
 
 ## Links
 - Vue:
