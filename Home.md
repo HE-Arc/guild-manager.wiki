@@ -1,5 +1,7 @@
 Welcome to the guild-manager wiki!
 
+The website is available on the following url: https://guildmanager.srvz-webapp.he-arc.ch/
+
 - [Maquettes](guild-manager_sketches.pdf)
 - [Schéma de la base de données](db_diagram/db.png) 
 - [Versions](Milestones)
