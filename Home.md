@@ -33,6 +33,7 @@ The website is available on the following url: https://guildmanager.srvz-webapp.
    - https://laravel.com/docs/8.x/requests
    - https://www.studentstutorial.com/laravel/crud_example
    - https://laravel.com/docs/8.x/eloquent
+   - https://stackoverflow.com/questions/36812476/how-to-change-value-of-a-request-parameter-in-laravel
 - Axios:
    - https://github.com/axios/axios
    - https://medium.com/javascript-in-plain-english/implement-movie-app-with-vue-vuetify-axios-open-movie-database-api-d12290318cf9
