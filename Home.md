@@ -8,7 +8,7 @@ The website is available on the following url: https://guildmanager.srvz-webapp.
 
 ## Launch
 - `npm install` and `npm run watch` in one terminal
-- then `php artisan migrate:refresh --seed` `php artisan serve` in another
+- then `php artisan migrate:refresh --seed` and finally `php artisan serve` in another
 
 ## Deployment
 - open *git bash*
