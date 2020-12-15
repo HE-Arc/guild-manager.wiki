@@ -13,6 +13,12 @@ The website is available on the following url: https://guildmanager.srvz-webapp.
 ## Deployment
 - open *git bash*
 - `ssh poweruser@guildmanager.srvz-webapp.he-arc.ch –p1427` (be sure to have a registered ssh key in your `.ssh/id_rsa.pub` file)
+- `ssh -p1427 poweruser@srvz-webapp.he-arc.ch`
+
+Database:
+- `mysql -u $GROUPNAME -h mysql -p$PASSWORD`
+- https://www.liquidweb.com/kb/show-list-mysql-databases-on-linux-via-command-line/
+- https://www.siteground.com/kb/how_can_i_empty_out_an_sql_database/
 
 ## Links
 - Vue:
