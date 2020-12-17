@@ -14,7 +14,7 @@ Technologies:
 
 Logique de l'application:
 - Test de compatibilité entre les guildes et les personnages (même serveur? même faction?)
-- Confirmation d'un master pour rejoindre une guilde
+- Confirmation d'un master/admin pour rejoindre une guilde
 
 ## Presentation (WIP)
 - https://docs.google.com/presentation/d/1kr2YlLYd0JPuTCiJ9jr-7F076W5GHxWzrQ-B16v-VY4/edit#slide=id.gb1a601350a_0_44
