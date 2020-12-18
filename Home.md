@@ -18,6 +18,7 @@ Logique de l'application:
 - Test de compatibilité pour les classes, rôles et factions (ex: Un Guerrier ne peut pas être un healer, Il n'y a pas de paladin dans la horde)
 - Confirmation d'un master/admin pour rejoindre une guilde
 - Possibilité de rejoindre une guilde ou un événement en donnant un code/mot de passe
+- Gestion des système de loot (chacun son tour, aléatoire, décision du leader(seul système implémenté))
 
 ## Presentation (WIP)
 - https://docs.google.com/presentation/d/1kr2YlLYd0JPuTCiJ9jr-7F076W5GHxWzrQ-B16v-VY4/edit#slide=id.gb1a601350a_0_44
