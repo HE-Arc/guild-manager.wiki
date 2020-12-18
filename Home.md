@@ -14,7 +14,17 @@ Technologies:
 
 Logique de l'application:
 - Test de compatibilité entre les guildes et les personnages (même serveur? même faction?)
+- Test de compatibilité pour les classes, rôles et factions (ex: Un Guerrier ne peut pas être un healer, Il n'y a pas de paladin dans la horde)
 - Confirmation d'un master/admin pour rejoindre une guilde
+- Possibilité de rejoindre une guilde ou un événement en donnant un code/mot de passe
+
+Qualité du code:
+- Réutiliser des composants
+- Ajouter plus de commentaires
+
+Autres:
+- améliorer le design 
+- améliorer le responsive design
 
 ## Presentation (WIP)
 - https://docs.google.com/presentation/d/1kr2YlLYd0JPuTCiJ9jr-7F076W5GHxWzrQ-B16v-VY4/edit#slide=id.gb1a601350a_0_44
