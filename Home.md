@@ -18,6 +18,7 @@ Logique de l'application:
 - Test de compatibilité entre les guildes et les personnages (même serveur? même faction?)
 - Test de compatibilité pour les classes, rôles et factions (ex: Un Guerrier ne peut pas être un healer, Il n'y a pas de paladin dans la horde)
 - Confirmation d'un master/admin pour rejoindre une guilde
+- Confirmation avant suppression
 - Gérer le cas ou l'unique maître d'une guilde quitte la guilde
 - Possibilité de rejoindre une guilde ou un événement en donnant un code/mot de passe
 - Gestion des système de loot (chacun son tour, aléatoire, décision du leader(seul système implémenté))
