@@ -13,6 +13,7 @@ Technologies:
 - Utilisation de middlewares (notamment pour l'authentification)
 - Réutilisation de composants
 - Ajouter la possibilité de modifier les mots de passes (`user`, `guild`, `event`)
+- Utilisation de StyleCI
 
 Logique de l'application:
 - Test de compatibilité entre les guildes et les personnages (même serveur? même faction?)
