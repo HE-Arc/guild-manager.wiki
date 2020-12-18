@@ -12,6 +12,7 @@ Technologies:
 - Hash des mots de passes dans la base de donnée
 - Utilisation de middlewares
 - Réutilisation de composants
+- Ajouter la possibilité de modifier les mots de passes (`user`, `guild`, `event`)
 
 Logique de l'application:
 - Test de compatibilité entre les guildes et les personnages (même serveur? même faction?)
