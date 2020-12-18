@@ -10,7 +10,7 @@ The website is available on the following url: https://guildmanager.srvz-webapp.
 Technologies:
 - Vrai système de token
 - Hash des mots de passes dans la base de donnée
-- Utilisation de middlewares
+- Utilisation de middlewares (notamment pour l'authentification)
 - Réutilisation de composants
 - Ajouter la possibilité de modifier les mots de passes (`user`, `guild`, `event`)
 
